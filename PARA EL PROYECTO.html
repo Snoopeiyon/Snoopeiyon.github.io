@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Opinión - Aula Virtual</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 10px;
+        }
+
+        .formulario {
+            background-color: #ffffff;
+            padding: 15px;
+            max-width: 600px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .campo input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        .pregunta {
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        .pregunta p {
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="radio"] {
+            transform: scale(1.2);
+            margin-right: 8px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.1rem;
+            background-color: #2c7be5;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #1a5dcc;
+        }
+
+        .final {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+            font-weight: bold;
+            color: green;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="formulario">
+    <h1>Formulario de Opinión</h1>
+    <h2>Implementación del Aula Virtual</h2>
+
+    <div class="campo">
+        <input type="text" placeholder="Institución Educativa">
+        <input type="text" placeholder="Nombre">
+        <input type="text" placeholder="Curso / Paralelo">
+        <input type="date">
+    </div>
+
+    <form onsubmit="enviarFormulario(event)">
+
+        <div class="pregunta">
+            <p>1. ¿Cree usted que el aula virtual es importante para el aprendizaje de los estudiantes?</p>
+            <label><input type="radio" name="p1" required> Sí</label>
+            <label><input type="radio" name="p1"> No</label>
+            <label><input type="radio" name="p1"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>2. ¿Considera que el aula virtual facilita el acceso a materiales educativos?</p>
+            <label><input type="radio" name="p2" required> Sí</label>
+            <label><input type="radio" name="p2"> No</label>
+            <label><input type="radio" name="p2"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>3. ¿Piensa que el uso del aula virtual mejora la comunicación entre docentes y estudiantes?</p>
+            <label><input type="radio" name="p3" required> Sí</label>
+            <label><input type="radio" name="p3"> No</label>
+            <label><input type="radio" name="p3"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>4. ¿Está de acuerdo en que el aula virtual ayuda a organizar mejor el tiempo de estudio?</p>
+            <label><input type="radio" name="p4" required> Sí</label>
+            <label><input type="radio" name="p4"> No</label>
+            <label><input type="radio" name="p4"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>5. ¿Cree que el aula virtual permite reforzar los contenidos vistos en clase?</p>
+            <label><input type="radio" name="p5" required> Sí</label>
+            <label><input type="radio" name="p5"> No</label>
+            <label><input type="radio" name="p5"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>6. ¿Cree usted que el aula virtual mejora la participación de los estudiantes en las actividades académicas?</p>
+            <label><input type="radio" name="p6" required> Sí</label>
+            <label><input type="radio" name="p6"> No</label>
+            <label><input type="radio" name="p6"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>7. ¿Considera que el aula virtual facilita el seguimiento del progreso académico del estudiante?</p>
+            <label><input type="radio" name="p7" required> Sí</label>
+            <label><input type="radio" name="p7"> No</label>
+            <label><input type="radio" name="p7"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>8. ¿Está de acuerdo en que el aula virtual es necesaria en la educación actual?</p>
+            <label><input type="radio" name="p8" required> Sí</label>
+            <label><input type="radio" name="p8"> No</label>
+            <label><input type="radio" name="p8"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>9. ¿Cree usted que el aula virtual permitiría a los estudiantes aprender a su propio ritmo?</p>
+            <label><input type="radio" name="p9" required> Sí</label>
+            <label><input type="radio" name="p9"> No</label>
+            <label><input type="radio" name="p9"> Tal vez</label>
+        </div>
+
+        <div class="pregunta">
+            <p>10. ¿Cree usted que la implementación del aula virtual fortalecería la calidad educativa de la institución?</p>
+            <label><input type="radio" name="p10" required> Sí</label>
+            <label><input type="radio" name="p10"> No</label>
+            <label><input type="radio" name="p10"> Tal vez</label>
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <div class="final" id="mensajeFinal">
+        Gracias por su opinión
+    </div>
+</div>
+
+<script>
+    function enviarFormulario(event) {
+        event.preventDefault();
+        document.getElementById("mensajeFinal").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
